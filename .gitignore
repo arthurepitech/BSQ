@@ -1,0 +1,8 @@
+bsq
+bonus/bsq_bonus
+*.o
+*.a
+*.gcda
+*.gcno
+unit_tests
+.DS_Store
